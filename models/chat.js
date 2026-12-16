@@ -19,6 +19,4 @@ created_at:{
 }
 });
 const chat = mongoose.model("chat", chatschema);
-
-
 module.exports = chat;
